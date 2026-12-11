@@ -1,13 +1,153 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0; url=index.htm">
-  <link rel="canonical" href="index.htm">
+  <meta name="theme-color" content="#fff8f5">
+  <meta name="description" content="Descubre el menú de Delicias Nora: cocina de casa, ingredientes frescos y postres preparados con cariño.">
   <title>Menú | Delicias Nora</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js" defer></script>
 </head>
 <body>
-  <p>Abriendo el <a href="index.htm">menú de Delicias Nora</a>…</p>
+  <div class="page">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Delicias Nora, inicio">delicias<span>.</span>nora</a>
+      <span class="location">Cocina hecha con cariño · Desde 1998</span>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <span class="eyebrow">Nuestra cocina</span>
+        <h1 id="page-title">Un menú para disfrutar</h1>
+        <p>Ingredientes frescos, recetas de casa y un toque especial.</p>
+      </section>
+
+      <section class="menu-section" id="favoritos" aria-labelledby="favorites-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Para comenzar</span>
+            <h2 id="favorites-title">Favoritos de la casa</h2>
+          </div>
+          <p class="section-note">Los más queridos de nuestro menú</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Bowl fresco con verduras y granos" fetchpriority="high">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Bowl de la huerta</h3><span class="price">$12</span></div>
+              <p>Quinoa, vegetales frescos, aguacate y aderezo cítrico de la casa.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Ensalada fresca con vegetales de temporada" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Ensalada Nora</h3><span class="price">$10</span></div>
+              <p>Hojas verdes, tomate, queso suave, semillas tostadas y vinagreta.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Plato casero servido con ingredientes frescos" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Tabla para compartir</h3><span class="price">$16</span></div>
+              <p>Selección de la casa con pan artesanal, dips y vegetales de estación.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section" id="principales" aria-labelledby="mains-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">Recién preparado</span>
+            <h2 id="mains-title">Platos principales</h2>
+          </div>
+          <p class="section-note">Sabor de casa en cada bocado</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pasta fresca con salsa y hierbas" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Pasta al pomodoro</h3><span class="price">$15</span></div>
+              <p>Pasta fresca, tomate cocido lentamente, albahaca y parmesano.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pollo dorado servido con acompañamiento" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Pollo a las hierbas</h3><span class="price">$18</span></div>
+              <p>Pollo dorado, hierbas aromáticas, papas rústicas y ensalada.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1476124369491-e7addf5db371?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Risotto cremoso preparado con vegetales" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Risotto de temporada</h3><span class="price">$17</span></div>
+              <p>Arroz cremoso, vegetales de estación y un toque de queso curado.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="menu-section" id="postres" aria-labelledby="desserts-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-label">El toque dulce</span>
+            <h2 id="desserts-title">Postres</h2>
+          </div>
+          <p class="section-note">Siempre hay espacio para algo dulce</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Postre de crema con fruta fresca" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Cheesecake de frutos rojos</h3><span class="price">$8</span></div>
+              <p>Base crocante, crema suave y frutos rojos de temporada.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Torta de chocolate cubierta de crema" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Torta de chocolate</h3><span class="price">$7</span></div>
+              <p>Bizcocho húmedo de cacao, ganache y crema batida.</p>
+            </div>
+          </article>
+          <article class="menu-card">
+            <div class="dish-image">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Helado servido con toppings dulces" loading="lazy">
+            </div>
+            <div class="dish-copy">
+              <div class="dish-title-row"><h3>Helado artesanal</h3><span class="price">$6</span></div>
+              <p>Dos sabores del día, preparados en casa con ingredientes naturales.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>Delicias Nora · Hecho en casa, servido con amor.</span>
+      <span>Precios en USD · Consulta opciones vegetarianas</span>
+    </footer>
+  </div>
 </body>
 </html>
